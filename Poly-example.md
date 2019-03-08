@@ -114,4 +114,4 @@ i 2 9 50
 </CsoundSynthesizer>
 ```
 
-Generates the audiofile: 
+Generates the audiofile: <https://raw.githubusercontent.com/gesellkammer/csound-plugins/master/poly/examples/poly.mp3>
