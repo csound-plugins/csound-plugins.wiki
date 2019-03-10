@@ -1,5 +1,9 @@
 Welcome to the csound-plugins wiki!
 
+# Installation
+
+See [installation](installation)
+
 # Plugins
 
 ## poly
