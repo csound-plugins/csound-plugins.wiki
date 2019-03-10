@@ -1,0 +1,26 @@
+Welcome to the csound-plugins wiki!
+
+# Plugins
+
+## poly
+
+These plugins implement parallel and sequential control over multiple instances of an opcode, allowing the user to create complex banks of oscillators, filters, etc.
+
+* poly
+* polyseq
+
+## dict plugins
+
+These plugins implement a hashtable, mapping strings or integers to other strings or float numbers.
+
+* dict_new
+* dict_get
+* dict_set
+* dict_free
+* dict_iter
+* dict_size
+* dict_query
+* dict_print
+
+
+
