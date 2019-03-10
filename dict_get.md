@@ -24,7 +24,7 @@ The type of key and value depend on the type definition of the `dict`, see [dict
 
 ## Arguments
 
-* `Skey` / `kkey`: the key to be queries, as previously set by `dict_set`
+* `Skey` / `kkey`: the key to be queries, as previously set by [dict_set](dict_set)
 * `idefault`: if the key is not present, this value is returned (defaults to 0)
 
 ### Output
@@ -101,3 +101,5 @@ i 1 0 2
 * [dict_set](dict_set)
 
 ## Credits
+
+Eduardo Moguillansky, 2019
