@@ -13,7 +13,7 @@ These plugins implement parallel and sequential control over multiple instances 
 
 These plugins implement a hashtable, mapping strings or integers to other strings or float numbers.
 
-* dict_new
+* [dict_new](dict_new)
 * dict_get
 * dict_set
 * dict_free
