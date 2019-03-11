@@ -1,4 +1,6 @@
-Welcome to the csound-plugins wiki!
+Welcome to the csound-plugins wiki! 
+
+This is a collection of plugins for [csound](https://csound.com/)
 
 # Installation
 
