@@ -95,7 +95,7 @@ i 1 0 2
 ## See also
 
 * [dict_new](dict_new)
-* [dict_set](dict_set)
+* [dict_get](dict_get)
 
 ## Credits
 
