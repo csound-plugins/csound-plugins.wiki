@@ -57,8 +57,6 @@ an opcode like `aout oscili 0.1, kfreq` will output an array of audio channels. 
 
 ## Examples
 
-[Listen to the result](https://raw.githubusercontent.com/gesellkammer/csound-plugins/master/src/poly/examples/poly.mp3)
-
 ```csound 
 
 <CsoundSynthesizer>
@@ -188,9 +186,9 @@ endin
 </CsInstruments>
 <CsScore>
 
-i 1 0 8
+; i 1 0 8
 ; i 2 9 50
-; i 3 0 1               ; this will fail, since UDOs don't work
+i 3 0 1
 
 </CsScore>
 </CsoundSynthesizer>

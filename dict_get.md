@@ -1,5 +1,7 @@
 # dict_get
 
+## Abstract
+
 Get a value from a hashtable
 
 ## Description
@@ -12,10 +14,10 @@ for number values)
 
 ## Syntax
 
-    kvalue dict_get Skeym [idefault=0]
-    kvalue dict_get kkey, [idefault=0]
-    Svalue dict_get Skey
-    Svalue dict_get kkey
+    kvalue dict_get idict, Skeym [idefault=0]
+    kvalue dict_get idict, kkey, [idefault=0]
+    Svalue dict_get idict, Skey
+    Svalue dict_get idict, kkey
     
 The type of key and value depend on the type definition of the `dict`, see [dict_new](dict_new)
 
@@ -24,6 +26,7 @@ The type of key and value depend on the type definition of the `dict`, see [dict
 
 ## Arguments
 
+* `ìdict`: the handle of the dict, as returned by `dict_new`
 * `Skey` / `kkey`: the key to be queries, as previously set by [dict_set](dict_set)
 * `idefault`: if the key is not present, this value is returned (defaults to 0)
 
