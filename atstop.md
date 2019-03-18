@@ -20,7 +20,7 @@ but at the moment the note is freed.
 
 ### Release time vs deinit time
 
-**Release time** is when the note is within its *relase phase*, which will only happen 
+**Release time** is when the note is within its *release phase*, which will only happen 
 if the note has an envelope with a release segment (like `linsegr`), or if it has 
 setup extra time with `xtratim`. The opcode `release` can be used to query if the 
 current note is being released. The instrument keeps running in release phase as 

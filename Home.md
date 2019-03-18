@@ -6,27 +6,33 @@ This is a collection of plugins for [csound](https://csound.com/)
 
 See [installation](installation)
 
-# Plugins
+
+## klib
+
+A hashtable for csound
+
+* [dict_new](dict_new): Create a hashtable 
+* [dict_free](dict_free): Free a hashtable 
+* [dict_get](dict_get): Get a value from a hashtable 
+* [dict_set](dict_set): Set (or remove) a value from a hashtable 
+* [dict_size](dict_size): Returns the number of key:value pairs in a dict 
+* [dict_query](dict_query): Query different properties of a dict 
+* [dict_print](dict_print): Prints the contents of a dict 
+
 
 ## poly
 
-These plugins implement parallel and sequential control over multiple instances of an opcode, allowing the user to create complex banks of oscillators, filters, etc.
+Multiple (parallel or sequential) instances of an opcode
 
-* [poly](poly)
-* [polyseq](polyseq)
+* [poly](poly): poly creates and controls multiple parallel version of an opcode 
+* [polyseq](polyseq): polyseq creates and controls multiple sequential version of an opcode 
 
-## dict plugins
 
-These plugins implement a hashtable, mapping strings or integers to other strings or float numbers.
+## sched
 
-* [dict_new](dict_new)
-* [dict_get](dict_get)
-* [dict_set](dict_set)
-* [dict_free](dict_free)
-* [dict_iter](dict_iter)
-* [dict_size](dict_size)
-* [dict_query](dict_query)
-* [dict_print](dict_print)
+Schedule an action when note is stopped
+
+* [atstop](atstop): Schedule an instrument at the end of the current instrument 
 
 
 
